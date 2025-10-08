@@ -1,0 +1,11 @@
+[build]
+builder = "NIXPACKS"
+buildCommand = "pnpm install && pnpm run build"
+
+[start]
+startCommand = "pnpm run start:prod"
+
+[deploy]
+# This ensures Railway redeploys automatically when your source changes
+watchPatterns = ["src/**"]
+restartPolicyType = "ALWAYS"
